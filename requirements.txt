@@ -1,0 +1,12 @@
+streamlit>=1.40,<2.0
+langgraph>=0.2,<1.0
+langchain-core>=0.3,<2.0
+agno>=1.0,<2.0
+python-dotenv>=1.0,<2.0
+mcp>=1.0,<2.0
+chromadb>=0.5,<2.0
+pypdf>=5.0,<7.0
+google-genai>=1.0,<2.0
+groq>=0.13,<1.0
+ollama>=0.4,<1.0
+
